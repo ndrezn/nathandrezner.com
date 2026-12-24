@@ -1,6 +1,6 @@
 ---
 layout: post
-title: A Year of Magazines
+title: My Year of Print and Procrastination
 ---
 I grew up on magazines: the science writing in Wired, the approval matrix in New York, the little projects every month in Popular Science. I remember being obsessed with the idea of building a tube amplifier, based on a (vastly oversimplified) single-page diagram explaining the project. Probably for the best that I just looked at pictures of the completed project.
 
@@ -13,8 +13,8 @@ Between all of them, I resolved to read every page of every issue that arrived o
 I wasn't the only one in the household who got a kick out of magazines this year. My partner, Cait, spent time with National Geographic and The Atlantic. Our puppy, Harriet, is also a fan. Though, her appreciation of magazines is a bit different than ours.
 
 <div class='image-line2'>
-	<img class='photo' src="/images/blog//IMG_4341.jpeg">
-	<img class='photo' src="/images/blog//IMG_4343.jpeg">
+	<img class='photo' src="/images/blog//IMG_0212.jpeg">
+	<img class='photo' src="/images/blog//IMG_0213.jpeg">
 </div>
 <div style="text-align:center; margin: 0 auto;">
 	<small >Many fans of magazines in our house.</small>	
@@ -23,7 +23,7 @@ I wasn't the only one in the household who got a kick out of magazines this year
 More than once I found myself schlepping over to [Multimags](https://www.instagram.com/multimags_montreal/?hl=en), our local magazine shop (and, in my opinion, an extremely underrated chain of Montréal bookstores) to replace whatever Hattie had chewed up that week.
 
 <div class='image-line2'>
-	<img class='photo' style="width:90%" src="/images/blog/IMG_4676.jpeg">
+	<img class='photo' style="width:90%" src="/images/blog/IMG_0214.jpeg">
 </div>
 <div style="text-align:center; margin: 0 auto;">
 	<small >I should probably start recycling.</small>
