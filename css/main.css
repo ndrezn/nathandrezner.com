@@ -30,61 +30,6 @@ a {
     }
 }
 
-@media (max-width: 700px) {
-    body {
-        font-size: 1.125em;
-    }
-
-    header,
-    #footer {
-        padding: 16px 20px;
-    }
-
-    header {
-        display: flex;
-        justify-content: space-between;
-    }
-
-    #location,
-    #nav,
-    #footer {
-        position: static;
-    }
-
-    body .contact,
-    body .photoby,
-    body #fadein,
-    body #body-text {
-        width: 88%;
-    }
-
-    body .contact,
-    body .photoby {
-        padding-top: 48px;
-    }
-
-    body .contact:not(#body-text) {
-        padding-top: 25vh;
-    }
-
-    #body-text {
-        padding-bottom: 80px;
-    }
-
-    #footer {
-        padding-top: 48px;
-    }
-
-    /* Grow photos toward the screen centre so outer columns don't spill off-screen */
-    .image-line > .photo:nth-child(3n + 1) {
-        transform-origin: left center;
-    }
-
-    .image-line > .photo:nth-child(3n) {
-        transform-origin: right center;
-    }
-}
-
 a:hover {
     font-style: italic;
 }
@@ -279,5 +224,60 @@ a:hover {
         --editor-text-color: #f5f5f5;
         --button-bg-color: #1a73e8;
         --button-hover-bg-color: #135ba1;
+    }
+}
+
+@media (max-width: 700px) {
+    body {
+        font-size: 1.125em;
+    }
+
+    header,
+    #footer {
+        padding: 16px 20px;
+    }
+
+    header {
+        display: flex;
+        justify-content: space-between;
+    }
+
+    #location,
+    #nav,
+    #footer {
+        position: static;
+    }
+
+    body .contact,
+    body .photoby,
+    body #fadein,
+    body #body-text {
+        width: 88%;
+    }
+
+    body .contact,
+    body .photoby {
+        padding-top: 48px;
+    }
+
+    body .contact:not(#body-text) {
+        padding-top: 25vh;
+    }
+
+    #body-text {
+        padding-bottom: 80px;
+    }
+
+    #footer {
+        padding-top: 48px;
+    }
+
+    /* Grow photos toward the screen centre so outer columns don't spill off-screen */
+    .image-line > .photo:nth-child(3n + 1) {
+        transform-origin: left center;
+    }
+
+    .image-line > .photo:nth-child(3n) {
+        transform-origin: right center;
     }
 }
