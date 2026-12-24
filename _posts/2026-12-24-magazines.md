@@ -11,7 +11,7 @@ I subscribed to *Harper's*, *The New Yorker*, *New York*, and *The Walrus*. I (b
 
 Between all of them, I resolved to read every page of every issue that arrived on my doorstep. At the cost of various other hobbies, side interests, and my girlfriend’s sanity, I'm pleased to report that I stuck to my word.
 
-I wasn't the only one in the household who got a kick out of magazines this year. Cai spent time with *National Geographic* and *The Atlantic*. Our puppy, Harriet, is also a fan. Though, her appreciation of magazines is a bit different than ours.
+I wasn't the only one in the household who got a kick out of magazines this year. Cait spent time with *National Geographic* and *The Atlantic*. Our puppy, Harriet, is also a fan. Though, her appreciation of magazines is a bit different than ours.
 
 <div class='image-line2'>
 	<img class='photo' src="/images/blog//IMG_0212.jpeg">
