@@ -3,7 +3,7 @@ layout: post
 title: My Year of Print and Procrastination
 social_preview: /images/blog/IMG_0214.jpeg
 ---
-I grew up on magazines: the science writing in *Wired*, the approval matrix in *New York*, the little projects every month in *Popular Science*. I remember being obsessed with the idea of building a tube amplifier, based on a (vastly oversimplified) single-page diagram explaining the project. Probably for the best that I just looked at pictures of the completed project.
+I grew up on magazines: the science writing in *Wired*, the approval matrix in *New York*, the little projects every month in *Popular Science*. I remember being obsessed with the idea of building a tube amplifier, based on a (vastly oversimplified) single-page diagram explaining the project. Probably for the best that I just looked at pictures, but the power of magazines to send the imagination spinning stuck with me.
 
 Last fall, I decided to get back into it. First-year subscriptions to magazines are pretty cheap (Seriously! Twelve issues of *Vogue* are $20! What are you waiting for!) and the raw thrill of waiting for surprises in the mail is something to behold. It was also an opportunity to ditch the scrolling apps: reading is an excellent alternative, and a constant stream of new issues doesn't leave much excuse for Reels. 
 
