@@ -1,6 +1,7 @@
 ---
 layout: post
 title: My Year of Print and Procrastination
+social_preview: /images/blog/IMG_0214.jpeg
 ---
 I grew up on magazines: the science writing in *Wired*, the approval matrix in *New York*, the little projects every month in *Popular Science*. I remember being obsessed with the idea of building a tube amplifier, based on a (vastly oversimplified) single-page diagram explaining the project. Probably for the best that I just looked at pictures of the completed project.
 
