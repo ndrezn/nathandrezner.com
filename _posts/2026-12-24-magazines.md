@@ -2,15 +2,6 @@
 layout: post
 title: A Year of Magazines
 ---
-- wikipedia - tate, storm drainage
-- fiction - lerner, criticism by egan, coverage of berger, franzen, 
-- puzzles - nyer, cryptics, new york is impossible
-- life of m
-
-—-
-
-  
-
 I grew up on magazines: the science writing in Wired, the approval matrix in New York, the little projects every month in Popular Science. I remember being obsessed with the idea of building a tube amplifier, based on a (vastly oversimplified) single-page diagram explaining the project. Probably for the best that I just looked at pictures of the completed project.
 
 Last fall, I decided to get back into it. First-year subscriptions to magazines are pretty cheap (Seriously! Twelve issues of Vogue are $20! What are you waiting for!) and the raw thrill of waiting for surprises in the mail is something to behold. It was also an opportunity to ditch the scrolling apps: reading is an excellent alternative, and a constant stream of new issues doesn't leave much excuse for Reels. 
