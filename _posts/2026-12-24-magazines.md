@@ -12,13 +12,22 @@ Between all of them, I resolved to read every page of every issue that arrived o
 
 I wasn't the only one in the household who got a kick out of magazines this year. My partner, Cait, spent time with National Geographic and The Atlantic. Our puppy, Harriet, is also a fan. Though, her appreciation of magazines is a bit different than ours.
 
-![[IMG_4341.jpeg]]
-
-![[IMG_4343.jpeg]]
+<div class='image-line2'>
+	<img class='photo' src="/images/blog//IMG_4341.jpeg">
+	<img class='photo' src="/images/blog//IMG_4343.jpeg">
+</div>
+<div style="text-align:center; margin: 0 auto;">
+	<small >Many fans of magazines in our house.</small>	
+</div>
 
 More than once I found myself schlepping over to [Multimags](https://www.instagram.com/multimags_montreal/?hl=en), our local magazine shop (and, in my opinion, an extremely underrated chain of Montréal bookstores) to replace whatever Hattie had chewed up that week.
 
-![[IMG_4676.jpeg]]
+<div class='image-line2'>
+	<img class='photo' style="width:90%" src="/images/blog/IMG_4676.jpeg">
+</div>
+<div style="text-align:center; margin: 0 auto;">
+	<small >I should probably start recycling.</small>
+</div>
 
 As a consequence of the magazines, I didn't have much time for books this year, but a few I fell in love with were based on their author's contributions to style. Capote's In Cold Blood was a highlight and I read basically anything I could get my hands on by John McPhee: Oranges, The Pine Barrens, and The Control of Nature. [From the archives](https://www.newyorker.com/magazine/1968/06/22/the-lawns-of-wimbledon), his profile of the lawn keeper at Wimbledon is a masterwork. At 95, McPhee is still writing: He added to his "Tabula Rasa" series [in April](https://www.newyorker.com/magazine/2026/04/27/tabula-rasa-volume-six). 
 
