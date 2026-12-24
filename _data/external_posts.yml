@@ -41,14 +41,26 @@
   url: "https://plotly.com/blog/plotly-cloud-best-way-publish-dash-apps/"
   tag: plotly
 
+- date: 2025-06-06
+  title: "OAuth for Dash Enterprise: Sophisticated Data Security for Plotly Dash Apps"
+  excerpt: "Pass-through authentication for Dash apps and callbacks. Dead-simple developer experience."
+  url: "https://plotly.com/blog/oauth-sophisticated-data-security-dash-apps/"
+  tag: plotly 
+
 - date: 2024-12-05
   title: "Plotly.py 6, Plotly.js 3, Dash 3, and a new Kaleido"
-  excerpt: "One of our bigger set of OSS releases. Co-written with Greg Wilson."
+  excerpt: "One of our bigger set OSS releases. Co-written with Greg Wilson."
   url: "https://plotly.com/blog/plotly-dash-major-release/"
-  tag: plotly
+  tag: plotly 
 
 - date: 2024-11-27
   title: "Range charts in Plotly"
   excerpt: "MinutePhysics claimed Plotly couldn't product range charts. Hmmm..."
   url: "https://plotly.com/blog/range-charts-in-plotly/"
+  tag: plotly
+  
+- date: 2024-08-30
+  title: "Plotly is Switching to MapLibre"
+  excerpt: "Maps are hard! We swapped to an open map standard for Plotly.js. Why? How? Read on! Co-written with Birk Skyum."
+  url: "https://plotly.com/blog/plotly-is-switching-to-maplibre/"
   tag: plotly
